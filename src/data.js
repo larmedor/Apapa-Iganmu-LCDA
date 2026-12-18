@@ -1,8 +1,10 @@
+import chairmanImage from './assets/images/Chairman image.jpg';
+
 export const chairman = {
   name: 'Hon. Jimoh Olawale Saliu',
   alias: 'Olugbani / Alfa Wale',
   position: 'Executive Chairman',
-  image: 'https://apapaiganmulcda.lg.gov.ng/wp-content/uploads/2025/10/Picture2.jpg',
+  image: chairmanImage,
   welcome: 'Leadership is not about holding power, but about empowering others to create lasting change in our communities.',
 };
 
